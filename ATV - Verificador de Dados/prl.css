@@ -1,0 +1,48 @@
+*{
+    display: flex;
+    flex-direction: column;
+    background: purple;
+}
+
+.cartao{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background: yellow;
+    border-radius: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: cyan;
+}
+
+p{
+    font-size: 20px;
+}
+
+p#tela-mensagem{
+    background: gray;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+label{
+    font-size: 17px;
+}
+
+input{
+    width: 200px;
+    height: 25px;
+    border-radius: 15px;
+    border: none;
+    outline: none;
+}
+
+button{
+    width: 100px;
+    height: 35px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    background: black;
+}
+
